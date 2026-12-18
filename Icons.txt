@@ -1,0 +1,199 @@
+-- =========================
+-- UI & SYSTEM
+-- =========================
+Settings icon : rbxassetid://114039308355138
+Sound ON icon : rbxassetid://83942837305412
+Sound OFF icon : rbxassetid://83942837305412
+Search icon : rbxassetid://131583317824756
+Trash icon : rbxassetid://78022912341603
+Stats icon : rbxassetid://115395582159450
+Trade icon : rbxassetid://73327158797856
+Shield icon : rbxassetid://137408027821109
+Redo icon angled right : rbxassetid://113510393885339
+Undo icon angled right : rbxassetid://123577075656836
+Roblox blue verified : rbxassetid://76997362973733
+Roblox blue verified angled right : rbxassetid://135926912369567
+
+Locked icon : rbxassetid://134313962529860
+Locked icon angled right : rbxassetid://84391009950931
+Unlocked icon : rbxassetid://126390195776323
+Unlocked icon angled right : rbxassetid://134313962529860
+
+Calendar icon : rbxassetid://125826478078435
+Calendar icon angled right : rbxassetid://123610090278921
+Golden calendar icon : rbxassetid://89443442446585
+Golden calendar icon angled right : rbxassetid://85360656115939
+
+-- =========================
+-- PLAYERS & SOCIAL
+-- =========================
+Add player icon : rbxassetid://87313957360007
+Two players icon : rbxassetid://81563268028251
+Four players icon : rbxassetid://134098821114453
+Purple devil player icon : rbxassetid://135661903702842
+
+-- =========================
+-- CURRENCY & ECONOMY
+-- =========================
+Coin icon : rbxassetid://125033319122665
+Three coins row icon : rbxassetid://120500723870345
+Three coins pile icon : rbxassetid://87034669927374
+Four coins stack icon : rbxassetid://106791425700348
+Golden coin pile icon : rbxassetid://132612411547026
+Golden coin vault icon : rbxassetid://82092652874810
+Money stack icon : rbxassetid://70666404213952
+Robux icon : rbxassetid://95496708722298
+Robux icon angled right : rbxassetid://111083945895639
+
+-- =========================
+-- PROGRESSION, BADGES & TROPHIES
+-- =========================
+Rebirth icon : rbxassetid://105823629876720
+Rebirth green variant icon : rbxassetid://107643425708796
+Green upgrade icon : rbxassetid://85766601373127
+Green upgrade icon angled right : rbxassetid://93988606219008
+Golden upgrade icon : rbxassetid://102455160344681
+Golden upgrade icon angled right : rbxassetid://132385109859224
+Muscle icon : rbxassetid://137479026159759
+
+Golden trophy icon : rbxassetid://96138429948486
+Silver trophy icon : rbxassetid://132348730158347
+Bronze trophy icon : rbxassetid://105202942763309
+
+Bronze badge icon : rbxassetid://107443703818164
+Bronze badge icon angled right : rbxassetid://93911399812551
+Silver badge icon : rbxassetid://78030008301714
+Silver badge icon angled right : rbxassetid://101374733011190
+Golden badge icon : rbxassetid://84947147513982
+Golden badge icon angled right : rbxassetid://93237977212668
+
+Quest scroll icon : rbxassetid://126392019251743
+Golden quest scroll icon : rbxassetid://120871953259732
+Blue quest scroll icon : rbxassetid://92286894705652
+
+Crown icon : rbxassetid://102974598231616
+Crown icon angled right : rbxassetid://129865708181535
+
+-- =========================
+-- GIFTS, CHESTS & KEYS
+-- =========================
+Red gift icon : rbxassetid://122151793654402
+Red gift icon variant : rbxassetid://103985188684053
+Green gift icon : rbxassetid://103245383061160
+Purple gift icon : rbxassetid://123170802991138
+Purple gift icon variant : rbxassetid://127310561785942
+
+Chest icon : rbxassetid://77616759414518
+Chest icon angled right : rbxassetid://90386563767515
+
+Key icon : rbxassetid://77656651966217
+Blue key icon : rbxassetid://120107350156033
+
+-- =========================
+-- ITEMS, TOOLS & EQUIPMENT
+-- =========================
+Axe icon : rbxassetid://72067816081016
+Axe icon angled right : rbxassetid://102939389440801
+Hammer icon : rbxassetid://117473552592007
+Hammer icon angled right : rbxassetid://121297825908348
+Magnet icon : rbxassetid://78513049813589
+Magnet icon angled right : rbxassetid://82566199599055
+
+Brown backpack icon : rbxassetid://94171342350845
+Brown backpack icon angled right : rbxassetid://140663950942017
+Golden backpack icon : rbxassetid://138165583337085
+Golden backpack icon angled right : rbxassetid://117393013555574
+
+Blue shoe icon : rbxassetid://80184389303970
+Red shoe icon : rbxassetid://110306318849384
+Yellow shoe icon : rbxassetid://138458630900850
+
+Golden spring icon : rbxassetid://93692496616252
+Red spring icon : rbxassetid://91381190343028
+Blue spring icon : rbxassetid://79641339821960
+
+Egg icon : rbxassetid://132030564859829
+Golden egg icon : rbxassetid://113416747939922
+
+Golden dice icon : rbxassetid://112819875958470
+White dice icon : rbxassetid://81868069774043
+
+Paw icon : rbxassetid://77074820095429
+Paw icon angled right : rbxassetid://90759226253755
+Golden paw icon : rbxassetid://79281137816508
+Golden paw icon angled right : rbxassetid://88734164199726
+
+-- =========================
+-- BOOKS
+-- =========================
+Blue book icon : rbxassetid://119725843761532
+Blue book icon angled right : rbxassetid://79640278698024
+Green book icon : rbxassetid://79539618678268
+Green book icon angled right : rbxassetid://77459241950917
+Purple book icon : rbxassetid://117207043208739
+Purple book icon angled right : rbxassetid://97483126703433
+Red book icon : rbxassetid://117425938921242
+Red book icon angled right : rbxassetid://138639228512963
+Golden book icon : rbxassetid://110832934918231
+Golden book icon angled right : rbxassetid://94511562748058
+
+-- =========================
+-- TRAILS & EFFECTS
+-- =========================
+Blue trail icon : rbxassetid://113287848907721
+Green trail icon : rbxassetid://101733309773012
+Purple trail icon : rbxassetid://127597913030132
+Red trail icon : rbxassetid://72904655944196
+Golden trail icon : rbxassetid://85003966017033
+Radial light rays icon : rbxassetid://134217444053821
+
+-- =========================
+-- ELEMENTS, STARS & CLOVERS
+-- =========================
+Purple lightning icon : rbxassetid://87186660309435
+Blue lightning icon : rbxassetid://111843296631196
+Red lightning icon : rbxassetid://116994433023202
+Green lightning icon : rbxassetid://135044949897415
+Storm cloud icon : rbxassetid://74976324686051
+
+Red fire icon : rbxassetid://78970514864199
+Red fire icon variant angled right : rbxassetid://134576817902799
+Green fire icon : rbxassetid://136655527898258
+Purple fire icon : rbxassetid://102379520688223
+Blue fire icon : rbxassetid://124250912650016
+
+Yellow star icon : rbxassetid://89160244317826
+Yellow star icon angled right : rbxassetid://123360543108936
+Blue star icon : rbxassetid://107886129048672
+Blue star icon angled right : rbxassetid://71731651029059
+Purple star icon : rbxassetid://98257353593433
+Purple star icon angled right : rbxassetid://128256311918026
+Red star icon : rbxassetid://87389461669069
+Red star icon angled right : rbxassetid://82103761970592
+Green star icon : rbxassetid://88581975439384
+Green star icon angled right : rbxassetid://97910760786700
+
+Green clover icon : rbxassetid://118135380841011
+Green clover icon angled right : rbxassetid://85003077421386
+Green clover icon variant 2 : rbxassetid://97618675163586
+Purple clover icon : rbxassetid://115004016534697
+Purple clover icon angled right : rbxassetid://127848949984084
+
+-- =========================
+-- WORLDS & SKULLS
+-- =========================
+World icon : rbxassetid://87831005247559
+Red world icon : rbxassetid://101117666086678
+Golden world icon : rbxassetid://107822388101444
+
+Peach skull icon : rbxassetid://96575146770822
+White skull icon : rbxassetid://84058950298471
+
+-- =========================
+-- CHRISTMAS / SEASONAL
+-- =========================
+Candy cane icon : rbxassetid://90665865572359
+Santa hat icon : rbxassetid://139976612179224
+Snowflake icon : rbxassetid://70924987928846
+Snowman icon : rbxassetid://128860334518325
+Christmas tree icon : rbxassetid://74861913657431

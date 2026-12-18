@@ -1,0 +1,2 @@
+Studs texture id : 6927295847 (TEXTURE ID)
+Weld texture : 18623855912 (TEXTURE ID)
